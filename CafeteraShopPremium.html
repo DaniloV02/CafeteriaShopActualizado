@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cafetera Shop Premium</title>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600&family=Roboto&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="CafeteraShopPremium.css">
+</head>
+<body>
+  <header>
+    <h1>☕ Cafetera Shop Premium ☕</h1>
+    <nav>
+      <ul>
+        <li><a href="#italianas">Italianas</a></li>
+        <li><a href="#electricas">Eléctricas</a></li>
+        <li><a href="#coleccion">Colección Retro</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <h2 class="titulo-principal">Catálogo Nostálgico de Cafeteras Premium</h2>
+
+    <!-- Sección Italianas -->
+    <section id="italianas">
+      <h3>🇮🇹 Cafeteras Italianas Clásicas</h3>
+      <div class="catalogo-grid">
+        <div class="producto-card">
+          <img src="CarpetaImagenes2/MokaCafetera.jpg" alt="Moka Express">
+          <h3>Moka Express</h3>
+          <p>La clásica cafetera italiana de aluminio.</p>
+          <p class="precio">$28.00</p>
+          <a href="#" class="btn-comprar" onclick="abrirCompra('Moka Express', '$28.00')">Comprar</a>
+        </div>
+        <div class="producto-card">
+          <img src="CarpetaImagenes2/MaderaCafetera.jpg" alt="Moka Elite">
+          <h3>Moka Elite</h3>
+          <p>Acabado premium con mango de madera.</p>
+          <p class="precio">$35.00</p>
+          <a href="#" class="btn-comprar" onclick="abrirCompra('Moka Elite', '$35.00')">Comprar</a>
+        </div>
+        <div class="producto-card">
+          <img src="CarpetaImagenes2/RetroCafetera.jpeg" alt="Moka Retro">
+          <h3>Moka Retro</h3>
+          <p>Diseño vintage en tonos cobre y bronce.</p>
+          <p class="precio">$40.00</p>
+          <a href="#" class="btn-comprar" onclick="abrirCompra('Moka Retro', '$40.00')">Comprar</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Sección Eléctricas -->
+    <section id="electricas">
+      <h3>⚡ Cafeteras Eléctricas Premium</h3>
+      <div class="catalogo-grid">
+        <div class="producto-card">
+          <img src="CarpetaImagenes2/Vintageelectrica.jpg" alt="Cafetera Vintage Eléctrica">
+          <h3>Cafetera Vintage Eléctrica</h3>
+          <p>Estilo nostálgico con tecnología moderna.</p>
+          <p class="precio">$55.00</p>
+          <a href="#" class="btn-comprar" onclick="abrirCompra('Cafetera Vintage Eléctrica', '$55.00')">Comprar</a>
+        </div>
+        <div class="producto-card">
+          <img src="CarpetaImagenes2/Baristapro.jpg" alt="Cafetera Barista Pro">
+          <h3>Cafetera Barista Pro</h3>
+          <p>Ideal para espressos de calidad profesional.</p>
+          <p class="precio">$85.00</p>
+          <a href="#" class="btn-comprar" onclick="abrirCompra('Cafetera Barista Pro', '$85.00')">Comprar</a>
+        </div>
+        <div class="producto-card">
+          <img src="CarpetaImagenes2/RetroCafetera.jpeg" alt="Cafetera Automática Retro">
+          <h3>Cafetera Automática Retro</h3>
+          <p>Diseño retro con botones metálicos.</p>
+          <p class="precio">$95.00</p>
+          <a href="#" class="btn-comprar" onclick="abrirCompra('Cafetera Automática Retro', '$95.00')">Comprar</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Sección Colección Retro -->
+    <section id="coleccion">
+      <h3>🎩 Colección de Cafeteras Retro</h3>
+      <div class="catalogo-grid">
+        <div class="producto-card">
+          <img src="CarpetaImagenes3/Cafetera50años.jpg" alt="Cafetera Clásica de Lujo">
+          <h3>Cafetera Clásica de Lujo</h3>
+          <p>Inspirada en cafeterías de los años 50.</p>
+          <p class="precio">$120.00</p>
+          <a href="#" class="btn-comprar" onclick="abrirCompra('Cafetera Clásica de Lujo', '$120.00')">Comprar</a>
+        </div>
+        <div class="producto-card">
+          <img src="CarpetaImagenes3/Dorada retro.jpg" alt="Cafetera Dorada Retro">
+          <h3>Cafetera Dorada Retro</h3>
+          <p>Acabado dorado elegante y sofisticado.</p>
+          <p class="precio">$140.00</p>
+          <a href="#" class="btn-comprar" onclick="abrirCompra('Cafetera Dorada Retro', '$140.00')">Comprar</a>
+        </div>
+        <div class="producto-card">
+          <img src="CarpetaImagenes3/Coleccion.jpg" alt="Cafetera de Colección">
+          <h3>Cafetera de Colección</h3>
+          <p>Pieza nostálgica para verdaderos amantes del café.</p>
+          <p class="precio">$160.00</p>
+          <a href="#" class="btn-comprar" onclick="abrirCompra('Cafetera de Colección', '$160.00')">Comprar</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 Cafetera Shop Premium. Todos los derechos reservados.</p>
+  </footer>
+
+  <!-- Modal Compra -->
+  <div class="modal" id="modalCompra">
+    <div class="modal-content">
+      <h2 id="tituloProducto"></h2>
+      <p id="precioProducto"></p>
+
+      <!-- 🔹 Total dinámico -->
+      <label for="cantidadProducto"><strong>Cantidad:</strong></label>
+      <input type="number" id="cantidadProducto" value="1" min="1" required>
+      <p><strong>Total:</strong> <span id="totalProducto">$0.00</span></p>
+
+      <form id="formCompra">
+        <input type="text" placeholder="Nombre completo" required>
+        <input type="email" placeholder="Correo electrónico" required>
+        <input type="text" placeholder="Dirección de envío" required>
+        <select required>
+          <option value="">Método de pago</option>
+          <option value="Tarjeta">Tarjeta de crédito</option>
+          <option value="Nequi">Nequi</option>
+          <option value="Daviplata">Daviplata</option>
+          <option value="ContraEntrega">Contra entrega</option>
+        </select>
+        <button type="submit" class="btn-finalizar">Finalizar Compra</button>
+      </form>
+    </div>
+  </div>
+
+  <!-- Modal Confirmación -->
+  <div class="modal" id="modalConfirmacion">
+    <div class="modal-content">
+      <h2>🎉 ¡Compra Exitosa!</h2>
+      <p id="resumenCompra"></p>
+      <button class="btn-finalizar" onclick="cerrarConfirmacion()">Aceptar</button>
+    </div>
+  </div>
+
+  <!-- 🔹 Script -->
+  <script>
+    const modalCompra = document.getElementById("modalCompra");
+    const modalConfirmacion = document.getElementById("modalConfirmacion");
+    const tituloProducto = document.getElementById("tituloProducto");
+    const precioProducto = document.getElementById("precioProducto");
+    const totalProducto = document.getElementById("totalProducto");
+    const formCompra = document.getElementById("formCompra");
+    const cantidadProducto = document.getElementById("cantidadProducto");
+    const resumenCompra = document.getElementById("resumenCompra");
+
+    let precioBase = 0;
+
+    // Abrir modal de compra
+    function abrirCompra(producto, precio) {
+      tituloProducto.textContent = producto;
+      precioProducto.textContent = precio;
+
+      // Guardar precio como número
+      precioBase = parseFloat(precio.replace("$", ""));
+      cantidadProducto.value = 1;
+      actualizarTotal();
+
+      modalCompra.style.display = "flex";
+    }
+
+    // Actualizar total
+    function actualizarTotal() {
+      const cantidad = parseInt(cantidadProducto.value) || 1;
+      const total = precioBase * cantidad;
+      totalProducto.textContent = `$${total.toFixed(2)}`;
+    }
+
+    cantidadProducto.addEventListener("input", actualizarTotal);
+
+    // Cerrar modal al hacer click fuera
+    window.onclick = function(e) {
+      if (e.target === modalCompra) {
+        modalCompra.style.display = "none";
+      }
+      if (e.target === modalConfirmacion) {
+        modalConfirmacion.style.display = "none";
+      }
+    };
+
+    // Manejar formulario
+    formCompra.addEventListener("submit", function(e) {
+      e.preventDefault();
+      const cantidad = parseInt(cantidadProducto.value) || 1;
+      const total = precioBase * cantidad;
+
+      resumenCompra.innerHTML = `
+        Has comprado <strong>${cantidad}</strong> × <em>${tituloProducto.textContent}</em><br>
+        Total pagado: <strong>$${total.toFixed(2)}</strong>
+      `;
+
+      modalCompra.style.display = "none";
+      modalConfirmacion.style.display = "flex";
+      formCompra.reset();
+      totalProducto.textContent = "$0.00";
+    });
+
+    // Cerrar confirmación
+    function cerrarConfirmacion() {
+      modalConfirmacion.style.display = "none";
+    }
+  </script>
+</body>
+</html>

@@ -1,0 +1,277 @@
+/* === Reset básico === */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", Arial, sans-serif;
+}
+
+body {
+  background: #f8f5f0;
+  color: #333;
+  line-height: 1.6;
+}
+
+/* === Header === */
+.producto-header {
+  background: #6f4e37;
+  color: white;
+  padding: 20px;
+  text-align: center;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+.producto-header h1 {
+  margin-bottom: 10px;
+}
+
+/* === Menú de navegación === */
+.nav-menu {
+  list-style: none;
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.nav-menu li a {
+  text-decoration: none;
+  color: #fff;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.nav-menu li a:hover {
+  color: #ffd27f;
+}
+
+/* === Contenedor principal === */
+.container {
+  padding: 40px 20px;
+  max-width: 1200px;
+  margin: auto;
+}
+
+.categoria-titulo {
+  text-align: center;
+  margin-bottom: 30px;
+  font-size: 2rem;
+  color: #6f4e37;
+}
+
+/* === Secciones === */
+section {
+  margin-bottom: 50px;
+}
+
+section h3 {
+  font-size: 1.5rem;
+  margin-bottom: 20px;
+  color: #4b3621;
+  border-left: 6px solid #6f4e37;
+  padding-left: 10px;
+}
+
+/* === Grid de productos === */
+.catalogo-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+}
+
+.producto-card {
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+  padding: 15px;
+  text-align: center;
+  transition: transform 0.2s;
+}
+
+.producto-card:hover {
+  transform: translateY(-5px);
+}
+
+.producto-card img {
+  max-width: 100%;
+  height: 180px;
+  object-fit: cover;
+  border-radius: 8px;
+  margin-bottom: 15px;
+}
+
+.producto-card h3 {
+  font-size: 1.2rem;
+  margin-bottom: 10px;
+}
+
+.producto-card p {
+  font-size: 0.95rem;
+  margin-bottom: 8px;
+}
+
+.precio {
+  font-size: 1.1rem;
+  font-weight: bold;
+  color: #6f4e37;
+}
+
+/* === Botón comprar === */
+.btn-comprar {
+  display: inline-block;
+  padding: 10px 18px;
+  background: #6f4e37;
+  color: white;
+  border-radius: 8px;
+  text-decoration: none;
+  transition: background 0.3s;
+}
+
+.btn-comprar:hover {
+  background: #4b3621;
+}
+
+/* === Footer === */
+.footer {
+  background: #6f4e37;
+  color: white;
+  text-align: center;
+  padding: 15px;
+  margin-top: 40px;
+}
+
+/* === Modales === */
+.modal {
+  display: none;
+  position: fixed;
+  z-index: 2000;
+  left: 0; top: 0;
+  width: 100%; height: 100%;
+  background: rgba(0,0,0,0.6);
+  justify-content: center;
+  align-items: center;
+}
+
+.modal-content {
+  background: white;
+  padding: 30px;
+  border-radius: 12px;
+  text-align: center;
+  width: 90%;
+  max-width: 400px;
+  box-shadow: 0 6px 12px rgba(0,0,0,0.2);
+}
+
+.modal-content h2 {
+  margin-bottom: 15px;
+  color: #6f4e37;
+}
+
+.modal-content p {
+  margin-bottom: 15px;
+}
+
+/* === Inputs del formulario === */
+.modal-content input,
+.modal-content select {
+  width: 100%;
+  padding: 10px;
+  margin: 8px 0;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+}
+
+.btn-finalizar {
+  background: #6f4e37;
+  color: white;
+  border: none;
+  padding: 12px 20px;
+  border-radius: 8px;
+  cursor: pointer;
+  margin-top: 10px;
+  transition: 0.3s;
+}
+
+.btn-finalizar:hover {
+  background: #4b3621;
+}
+
+/* === Responsive para tablets y móviles === */
+@media (max-width: 1024px) {
+  .container {
+    padding: 30px 15px;
+  }
+  
+  .categoria-titulo {
+    font-size: 1.8rem;
+  }
+
+  section h3 {
+    font-size: 1.3rem;
+  }
+
+  .producto-card img {
+    height: 160px;
+  }
+
+  .nav-menu {
+    gap: 15px;
+  }
+}
+
+@media (max-width: 768px) {
+  .nav-menu {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .producto-card img {
+    height: 140px;
+  }
+
+  .producto-card h3 {
+    font-size: 1.1rem;
+  }
+
+  .producto-card p {
+    font-size: 0.9rem;
+  }
+
+  .precio {
+    font-size: 1rem;
+  }
+
+  .modal-content {
+    width: 95%;
+    padding: 20px;
+  }
+}
+
+@media (max-width: 480px) {
+  .categoria-titulo {
+    font-size: 1.5rem;
+  }
+
+  section h3 {
+    font-size: 1.1rem;
+  }
+
+  .producto-card img {
+    height: 120px;
+  }
+
+  .btn-comprar, .btn-finalizar {
+    padding: 8px 14px;
+    font-size: 0.9rem;
+  }
+
+  .modal-content h2 {
+    font-size: 1.3rem;
+  }
+
+  .modal-content p {
+    font-size: 0.9rem;
+  }
+}

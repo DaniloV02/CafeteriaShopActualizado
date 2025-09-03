@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Café Inteligente ☕️ - Blog y Tienda</title>
+  <link rel="stylesheet" href="estilos.css" />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&display=swap"
+    rel="stylesheet"
+  />
+  <link
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    rel="stylesheet"
+  />
+</head>
+<body>
+  <nav class="navbar container">
+    <a href="#home" class="logo">☕ Café Shop</a>
+    <ul class="nav-links">
+      <li><a href="#about">Sobre Nosotros</a></li>
+      <li><a href="#productos">Productos</a></li>
+      <li><a href="#blog">Blog</a></li>
+      <li><a href="#contacto">Contacto</a></li>
+    </ul>
+    <button class="btn-menu" aria-label="Abrir menú">&#9776;</button>
+  </nav>
+
+  <header id="home" class="hero container">
+    <h1>Bienvenido a Café Shop ☕️</h1>
+    <p>Tu lugar ideal para descubrir, aprender y disfrutar el mejor café</p>
+    <button id="generar-post" aria-label="Generar nuevo post">Generar Nuevo Post</button>
+  </header>
+
+  <section id="about" class="container section">
+    <h2>Sobre Nosotros</h2>
+    <p>
+      En Café Inteligente nos apasiona ofrecer la mejor experiencia cafetera con productos de alta calidad y contenido creado para amantes del café como tú.
+      Combinamos tradición y tecnología para que cada taza sea única.
+    </p>
+  </section>
+
+<section id="productos" class="container section">
+  <h2>Productos Destacados</h2>
+  <div class="productos-grid">
+    
+    <article class="producto-card">
+      <img src="CarpetaImagenes/coffee premium Arabe.jpg" alt="Café Premium" />
+      <h3>Café Premium</h3>
+      <p>Granos seleccionados con un sabor suave y aromático.</p>
+      <a href="CafeArabicaPremium.html">
+        <button>Ver Producto</button>
+      </a>
+    </article>
+
+    <article class="producto-card">
+      <img src="CarpetaImagenes/MoliniloManual.avif" alt="Molinillo manual" />
+      <h3>Molinillos Shop</h3>
+      <p>Perfecto para moler tu café justo antes de prepararlo.</p>
+      <a href="MolinilloManual.html">
+        <button>Ver Producto</button>
+      </a>
+    </article>
+
+    <article class="producto-card">
+      <img src="CarpetaImagenes/prensaFrancesaCafeteria.png" alt="Cafetera Shop Premium" />
+      <h3>Cafeteras Shop Premium</h3>
+      <p>Disfruta un café con cuerpo y sabor intenso.</p>
+      <a href="CafeteraShopPremium.html">
+        <button>Ver Producto</button>
+      </a>
+    </article>
+
+  </div>
+</section>
+
+  <section id="galeria" class="container section">
+    <h2>Galería de Café</h2>
+    <div class="galeria-grid">
+      <div class="galeria-loop">
+        <img src="CarpetaImagenes/coffee-66850_640.jpg" alt="Granos de café" />
+        <img src="CarpetaImagenes/coffee-8388244_1280.jpg" alt="Café espresso" />
+        <img src="CarpetaImagenes/Barista.jpg" alt="Barista preparando café" />
+        <img src="CarpetaImagenes/juego_de_tazas_de_cafe_voluto.jpg" alt="Tazas con café" />
+        <img src="CarpetaImagenes/cafe en taza.JPG" alt="Café en taza" />
+        <img src="CarpetaImagenes/articulos-145502.jpeg" alt="Planta de café" />
+
+        <img src="CarpetaImagenes/coffee-66850_640.jpg" alt="Granos de café" />
+        <img src="CarpetaImagenes/coffee-8388244_1280.jpg" alt="Café espresso" />
+        <img src="CarpetaImagenes/Barista.jpg" alt="Barista preparando café" />
+        <img src="CarpetaImagenes/juego_de_tazas_de_cafe_voluto.jpg" alt="Tazas con café" />
+        <img src="CarpetaImagenes/cafe en taza.JPG" alt="Café en taza" />
+        <img src="CarpetaImagenes/articulos-145502.jpeg" alt="Planta de café" />
+      </div>
+    </div>
+  </section>
+
+  <section id="blog" class="container section">
+    <h2>Blog Dinámico de Café</h2>
+    <div id="posts" aria-live="polite" aria-atomic="true"></div>
+  </section>
+
+  <section id="contacto" class="container section">
+    <h2>Suscríbete a Nuestro Newsletter</h2>
+    <form id="newsletter-form" aria-label="Formulario de suscripción al newsletter">
+      <input
+        type="email"
+        id="email"
+        placeholder="Tu correo electrónico"
+        aria-required="true"
+        required
+      />
+      <button type="submit">Suscribirse</button>
+    </form>
+    <p id="mensaje-newsletter" role="alert" aria-live="assertive"></p>
+  </section>
+
+  <footer>
+<div class="container footer-content">
+  <p>&copy; 2025 Café Shop</p>
+  <div class="social-icons">
+    <a href="https://www.facebook.com/Starbucks/" target="_blank" aria-label="Facebook">
+      <i class="fa-brands fa-facebook-f"></i>
+    </a>
+    <a href="https://www.instagram.com/cafelavidaesbella/" target="_blank" aria-label="Instagram">
+      <i class="fa-brands fa-instagram"></i>
+    </a>
+    <a href="https://twitter.com/CoffeeBean/" target="_blank" aria-label="Twitter">
+      <i class="fa-brands fa-twitter"></i>
+    </a>
+    <a href="https://www.youtube.com/@JamesHoffmann" target="_blank" aria-label="YouTube">
+      <i class="fa-brands fa-youtube"></i>
+    </a>
+  </div>
+</div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

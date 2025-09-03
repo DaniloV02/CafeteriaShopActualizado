@@ -1,0 +1,327 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Catálogo de Productos | Café Inteligente</title>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="CafeteraShopPremium.css" />
+  <style>
+    body {
+      font-family: 'Montserrat', sans-serif;
+      margin: 0;
+      padding: 0;
+      background: #f9f6f1;
+    }
+
+    .producto-header {
+      background: #4a2c2a;
+      color: white;
+      padding: 20px;
+      text-align: center;
+    }
+
+    .container {
+      padding: 20px;
+    }
+
+    .categoria {
+      margin: 30px 0 15px;
+      font-size: 1.5em;
+      color: #4a2c2a;
+      border-left: 6px solid #a0522d;
+      padding-left: 10px;
+    }
+
+    .catalogo-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+      gap: 20px;
+    }
+
+    .producto-card {
+      background: white;
+      border-radius: 10px;
+      padding: 15px;
+      text-align: center;
+      box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+      transition: transform 0.2s;
+    }
+
+    .producto-card:hover {
+      transform: scale(1.05);
+    }
+
+    .producto-card img {
+      width: 100%;
+      height: 180px;
+      object-fit: cover;
+      border-radius: 10px;
+    }
+
+    .precio {
+      font-weight: bold;
+      color: #4a2c2a;
+      margin: 10px 0;
+    }
+
+    .btn-comprar {
+      display: inline-block;
+      padding: 10px 15px;
+      background: #4a2c2a;
+      color: white;
+      border-radius: 8px;
+      text-decoration: none;
+      transition: 0.3s;
+    }
+
+    .btn-comprar:hover {
+      background: #a0522d;
+    }
+
+    footer {
+      text-align: center;
+      padding: 15px;
+      margin-top: 30px;
+      background: #4a2c2a;
+      color: white;
+    }
+
+    /* Estilo ventana compra */
+    .modal {
+      display: none;
+      position: fixed;
+      top: 0; left: 0;
+      width: 100%; height: 100%;
+      background: rgba(0,0,0,0.6);
+      justify-content: center;
+      align-items: center;
+    }
+
+    .modal-content {
+      background: white;
+      padding: 20px;
+      border-radius: 10px;
+      width: 350px;
+      text-align: center;
+    }
+
+    .modal-content h2 {
+      margin-bottom: 15px;
+      color: #4a2c2a;
+    }
+
+    .modal-content input, .modal-content select {
+      width: 100%;
+      padding: 8px;
+      margin: 8px 0;
+      border-radius: 5px;
+      border: 1px solid #ccc;
+    }
+
+    .btn-finalizar {
+      background: #4a2c2a;
+      color: white;
+      border: none;
+      padding: 10px;
+      border-radius: 8px;
+      cursor: pointer;
+      width: 100%;
+    }
+
+    .btn-finalizar:hover {
+      background: #a0522d;
+    }
+  </style>
+</head>
+<body>
+  <header class="producto-header">
+    <h1>Nuestros Productos ☕</h1>
+  </header>
+
+  <main class="container">
+
+    <!-- Sección 1: Cafés Especiales -->
+    <h2 class="categoria">Cafés Especiales</h2>
+    <div class="catalogo-grid">
+      <div class="producto-card">
+        <img src="CarpetaImagenes/CafeArabicoPremium.jpg" alt="Café Arábica Premium" />
+        <h3>Café Arábica Premium</h3>
+        <p>Granos seleccionados con aroma floral y sabor sedoso.</p>
+        <p class="precio">$12.99</p>
+        <a href="#" class="btn-comprar" onclick="abrirCompra('Café Arábica Premium', '$12.99')">Comprar</a>
+      </div>
+
+      <div class="producto-card">
+        <img src="CarpetaImagenes/Espresso Coffee Recipe.jpg" alt="Espresso Intenso" />
+        <h3>Espresso Intenso</h3>
+        <p>Tueste oscuro para un sabor fuerte y achocolatado.</p>
+        <p class="precio">$10.50</p>
+        <a href="#" class="btn-comprar" onclick="abrirCompra('Espresso Intenso', '$10.50')">Comprar</a>
+      </div>
+
+      <div class="producto-card">
+        <img src="CarpetaImagenes/Cafe Colombiano.jpeg" alt="Café Colombiano Supremo" />
+        <h3>Café Colombiano Supremo</h3>
+        <p>Reconocido mundialmente por su sabor balanceado y aroma suave.</p>
+        <p class="precio">$12.50</p>
+        <a href="#" class="btn-comprar" onclick="abrirCompra('Café Colombiano Supremo', '$12.50')">Comprar</a>
+      </div>
+    </div>
+
+    <!-- Sección 2: Cafés Preparados -->
+    <h2 class="categoria">Cafés Preparados</h2>
+    <div class="catalogo-grid">
+      <div class="producto-card">
+        <img src="CarpetaImagenes/Organico.jpg" alt="Café Orgánico" />
+        <h3>Café Orgánico</h3>
+        <p>Libre de químicos, producido de forma sostenible.</p>
+        <p class="precio">$13.90</p>
+        <a href="#" class="btn-comprar" onclick="abrirCompra('Café Orgánico', '$13.90')">Comprar</a>
+      </div>
+
+      <div class="producto-card">
+        <img src="CarpetaImagenes/Descafeinado.avif" alt="Descafeinado Suave" />
+        <h3>Descafeinado Suave</h3>
+        <p>Perfecto para disfrutar en la noche sin perder el sabor.</p>
+        <p class="precio">$9.99</p>
+        <a href="#" class="btn-comprar" onclick="abrirCompra('Descafeinado Suave', '$9.99')">Comprar</a>
+      </div>
+    </div>
+
+    <!-- Sección 3: Bebidas Clásicas -->
+    <h2 class="categoria">Bebidas Clásicas</h2>
+    <div class="catalogo-grid">
+      <div class="producto-card">
+        <img src="CarpetaImagenes/Capuchino.jpg" alt="Café Capuchino" />
+        <h3>Café Capuchino</h3>
+        <p>Mezcla cremosa con leche espumada y toque de cacao.</p>
+        <p class="precio">$14.20</p>
+        <a href="#" class="btn-comprar" onclick="abrirCompra('Café Capuchino', '$14.20')">Comprar</a>
+      </div>
+
+      <div class="producto-card">
+        <img src="CarpetaImagenes2/Latte.jpg" alt="Café Latte" />
+        <h3>Café Latte</h3>
+        <p>Suave y cremoso, perfecto para acompañar la mañana.</p>
+        <p class="precio">$13.50</p>
+        <a href="#" class="btn-comprar" onclick="abrirCompra('Café Latte', '$13.50')">Comprar</a>
+      </div>
+
+      <div class="producto-card">
+        <img src="CarpetaImagenes2/CafeFrio.jpg" alt="Café Frío Concentrado" />
+        <h3>Café Frío Concentrado</h3>
+        <p>Ideal para bebidas frías y postres con café.</p>
+        <p class="precio">$13.25</p>
+        <a href="#" class="btn-comprar" onclick="abrirCompra('Café Frío Concentrado', '$13.25')">Comprar</a>
+      </div>
+
+      <div class="producto-card">
+        <img src="CarpetaImagenes2/Mocha.jpg" alt="Café Mocha" />
+        <h3>Café Mocha</h3>
+        <p>Deliciosa combinación de espresso con chocolate y leche.</p>
+        <p class="precio">$14.80</p>
+        <a href="#" class="btn-comprar" onclick="abrirCompra('Café Mocha', '$14.80')">Comprar</a>
+      </div>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <p>&copy; 2025 Café Shop. Todos los derechos reservados.</p>
+  </footer>
+
+ <!-- Ventana modal compra -->
+<div class="modal" id="modalCompra">
+  <div class="modal-content">
+    <h2 id="tituloProducto"></h2>
+    <p id="precioProducto"></p>
+
+    <!-- 🔹 Cantidad y total -->
+    <label for="cantidadProducto"><strong>Cantidad:</strong></label>
+    <input type="number" id="cantidadProducto" value="1" min="1" required>
+    <p><strong>Total:</strong> <span id="totalProducto">$0.00</span></p>
+
+    <form id="formCompra">
+      <input type="text" placeholder="Nombre completo" required>
+      <input type="email" placeholder="Correo electrónico" required>
+      <input type="text" placeholder="Dirección de envío" required>
+      <select id="metodoPago" required>
+        <option value="">Método de pago</option>
+        <option value="Tarjeta">Tarjeta de crédito</option>
+        <option value="Nequi">Nequi</option>
+        <option value="Daviplata">Daviplata</option>
+        <option value="ContraEntrega">Contra entrega</option>
+      </select>
+      <button type="submit" class="btn-finalizar">Finalizar Compra</button>
+    </form>
+  </div>
+</div>
+
+<!-- Modal de confirmación -->
+<div class="modal" id="modalConfirmacion">
+  <div class="modal-content">
+    <h2>🎉 ¡Compra Exitosa!</h2>
+    <p id="resumenCompra"></p>
+    <button class="btn-finalizar" onclick="cerrarConfirmacion()">Aceptar</button>
+  </div>
+</div>
+
+<script>
+  const modal = document.getElementById("modalCompra");
+  const modalConfirmacion = document.getElementById("modalConfirmacion");
+  const tituloProducto = document.getElementById("tituloProducto");
+  const precioProducto = document.getElementById("precioProducto");
+  const cantidadProducto = document.getElementById("cantidadProducto");
+  const totalProducto = document.getElementById("totalProducto");
+  const resumenCompra = document.getElementById("resumenCompra");
+  const metodoPagoSelect = document.getElementById("metodoPago");
+  const formCompra = document.getElementById("formCompra");
+
+  let precioBase = 0;
+
+  function abrirCompra(nombre, valor) {
+    tituloProducto.textContent = nombre;
+    precioProducto.textContent = "Precio: " + valor;
+    precioBase = parseFloat(valor.replace("$", ""));
+    cantidadProducto.value = 1;
+    actualizarTotal();
+    modal.style.display = "flex";
+  }
+
+  function actualizarTotal() {
+    const cantidad = parseInt(cantidadProducto.value) || 1;
+    const total = precioBase * cantidad;
+    totalProducto.textContent = `$${total.toFixed(2)}`;
+  }
+
+  cantidadProducto.addEventListener("input", actualizarTotal);
+
+  formCompra.addEventListener("submit", function(e) {
+    e.preventDefault();
+    const cantidad = parseInt(cantidadProducto.value) || 1;
+    const total = precioBase * cantidad;
+    const metodoPago = metodoPagoSelect.value;
+
+    resumenCompra.innerHTML = `
+      Has comprado <strong>${cantidad}</strong> × <em>${tituloProducto.textContent}</em><br>
+      Total pagado: <strong>$${total.toFixed(2)}</strong><br>
+      Método de pago: <strong>${metodoPago}</strong>
+    `;
+
+    modal.style.display = "none";
+    modalConfirmacion.style.display = "flex";
+    formCompra.reset();
+    totalProducto.textContent = "$0.00";
+  });
+
+  function cerrarConfirmacion() {
+    modalConfirmacion.style.display = "none";
+  }
+
+  window.onclick = function(e) {
+    if (e.target === modal) modal.style.display = "none";
+    if (e.target === modalConfirmacion) modalConfirmacion.style.display = "none";
+  }
+</script>
+</body>
+</html>

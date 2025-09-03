@@ -1,0 +1,250 @@
+/* ===== Estilos generales ===== */
+body {
+  margin: 0;
+  font-family: 'Roboto', sans-serif;
+  background: #f7f3e9;
+  color: #3b2e2a;
+}
+
+/* ===== Header ===== */
+header {
+  background: #5a3e36;
+  color: #fff;
+  padding: 20px;
+  text-align: center;
+  font-family: 'Playfair Display', serif;
+  letter-spacing: 2px;
+}
+
+header h1 {
+  margin: 0;
+  font-size: 2.2em;
+}
+
+/* ===== Navegación ===== */
+nav ul {
+  list-style: none;
+  padding: 0;
+  margin: 15px 0 0;
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+
+nav a {
+  text-decoration: none;
+  color: #f7f3e9;
+  font-weight: bold;
+  transition: color 0.3s;
+}
+
+nav a:hover {
+  color: #d4a373;
+}
+
+/* ===== Main ===== */
+main {
+  max-width: 1200px;
+  margin: auto;
+  padding: 30px;
+}
+
+.titulo-principal {
+  text-align: center;
+  font-family: 'Playfair Display', serif;
+  margin-bottom: 25px;
+}
+
+/* ===== Grid de productos ===== */
+.catalogo-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 25px;
+}
+
+/* ===== Tarjeta de producto ===== */
+.producto-card {
+  background: #fff;
+  border: 2px solid #d4a373;
+  padding: 15px;
+  border-radius: 10px;
+  box-shadow: 3px 3px 8px rgba(0,0,0,0.15);
+  text-align: center;
+  transition: transform 0.3s;
+}
+
+.producto-card:hover {
+  transform: scale(1.05);
+}
+
+/* ===== Imagen del producto ===== */
+.producto-card img {
+  width: 100%;
+  height: 220px;
+  object-fit: cover; /* 🔹 Mantiene proporción y recorta si es necesario */
+  border-radius: 8px;
+  margin-bottom: 10px;
+  transition: transform 0.3s;
+}
+
+.producto-card img:hover {
+  transform: scale(1.05);
+}
+
+/* ===== Texto del producto ===== */
+.producto-card h3 {
+  font-family: 'Playfair Display', serif;
+  font-size: 1.3em;
+  margin: 10px 0;
+  color: #5a3e36;
+}
+
+.producto-card p {
+  font-size: 0.95em;
+  margin: 8px 0;
+}
+
+.precio {
+  font-weight: bold;
+  font-size: 1.1em;
+  color: #a0522d;
+}
+
+/* ===== Botón Comprar ===== */
+.btn-comprar {
+  display: inline-block;
+  padding: 10px 15px;
+  margin-top: 10px;
+  background: #5a3e36;
+  color: #fff;
+  border-radius: 5px;
+  text-decoration: none;
+  transition: background 0.3s;
+}
+
+.btn-comprar:hover {
+  background: #d4a373;
+  color: #000;
+}
+
+/* ===== Footer ===== */
+footer {
+  background: #5a3e36;
+  color: #fff;
+  text-align: center;
+  padding: 15px;
+  margin-top: 40px;
+  font-size: 0.9em;
+}
+
+/* ===== Modal ===== */
+.modal {
+  display: none;
+  position: fixed;
+  z-index: 999;
+  left: 0; top: 0;
+  width: 100%; height: 100%;
+  background: rgba(0,0,0,0.6);
+  justify-content: center;
+  align-items: center;
+}
+
+.modal-content {
+  background: #fff;
+  padding: 25px;
+  border-radius: 10px;
+  width: 90%;
+  max-width: 400px;
+  text-align: center;
+  border: 2px solid #d4a373;
+}
+
+.modal-content h2 {
+  margin-bottom: 15px;
+  font-family: 'Playfair Display', serif;
+  color: #5a3e36;
+}
+
+.modal-content input,
+.modal-content select {
+  width: 100%;
+  padding: 10px;
+  margin: 8px 0;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+
+.btn-finalizar {
+  background: #5a3e36;
+  color: #fff;
+  padding: 10px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  margin-top: 10px;
+}
+
+.btn-finalizar:hover {
+  background: #d4a373;
+  color: #000;
+}
+
+
+
+/* ===== Responsividad ===== */
+
+/* Tablet */
+@media (max-width: 992px) {
+  header h1 {
+    font-size: 1.8em;
+  }
+
+  nav ul {
+    gap: 15px;
+  }
+
+  .catalogo-grid {
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 20px;
+  }
+
+  .producto-card img {
+    height: 200px;
+  }
+}
+
+/* Celular */
+@media (max-width: 600px) {
+  header {
+    padding: 15px;
+  }
+
+  header h1 {
+    font-size: 1.5em;
+  }
+
+  nav ul {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  main {
+    padding: 15px;
+  }
+
+  .catalogo-grid {
+    grid-template-columns: 1fr; /* Una columna en móvil */
+  }
+
+  .producto-card img {
+    height: 180px;
+  }
+
+  .producto-card {
+    padding: 12px;
+  }
+
+  .btn-comprar {
+    width: 100%; /* Botón ancho en móvil */
+  }
+}
